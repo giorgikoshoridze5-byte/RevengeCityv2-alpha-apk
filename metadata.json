@@ -1,0 +1,6 @@
+{
+  "name": "Revenge City",
+  "description": "An open-world 3D action & driving Android game with modular vehicle physics, AI-driven NPCs with daily schedules and voice-acted dialogue, cinematic cutscenes, inventory management, cloud saves, and social leaderboards.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

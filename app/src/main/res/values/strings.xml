@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Revenge City</string>
+    <string name="subtitle_tagline">OPEN-WORLD ACTION &amp; TACTICAL DRIVING</string>
+    <string name="btn_new_game">NEW CAMPAIGN</string>
+    <string name="btn_continue">RESUME SAVE</string>
+    <string name="btn_garage">MODULAR GARAGE</string>
+    <string name="btn_inventory">INVENTORY</string>
+    <string name="btn_leaderboard">LEADERBOARDS</string>
+    <string name="btn_settings">OPTIMIZATION &amp; SAVES</string>
+    <string name="local_save_notice">Local Device Mode: Cloud sync &amp; online leaderboards require Firebase setup (currently running local saves &amp; syndicate rankings).</string>
+</resources>
